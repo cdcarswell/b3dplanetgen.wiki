@@ -1,5 +1,3 @@
-# Planet Cloud Shader
-
 The planet cloud shader can be found by selecting the __Planet Clouds__ object and by heading over to the Node Editor.
 
 There, you will see this node group:
