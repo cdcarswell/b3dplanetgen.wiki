@@ -1,5 +1,3 @@
-# Planet Atmosphere Shader
-
 The planet atmosphere shader can be found by selecting the __Planet Atmosphere__ object and by heading over to the Node Editor.
 
 There, you will see this node group:
