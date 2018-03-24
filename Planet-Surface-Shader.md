@@ -1,5 +1,3 @@
-# Planet Surface Shader
-
 The planet surface shader can be found by selecting the __Planet Surface__ object and by heading over to the Node Editor.
 
 There, you will see this node group:
